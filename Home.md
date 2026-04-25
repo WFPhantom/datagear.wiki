@@ -9,10 +9,8 @@ UNDER CONSTRUCTION
   "slot": "mainhand",
   "conditions": {
     "attack_damage": { "min": 5.0 },
-    "AND": [
-      { "armor": { "min": 2.0 } },
-      { "equipment_slot": "chest" }
-    ],
+    "armor": { "min": 2.0 },
+    "equipment_slot": "chest",
     "OR": [
       { "max_damage": { "min": 100.0 } },
       { "unbreakable": true }
