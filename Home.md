@@ -11,13 +11,13 @@ UNDER CONSTRUCTION
     "attack_damage": { "min": 5.0 },
     "AND": [
       { "armor": { "min": 2.0 } },
-      { "equipment_slot": { "equals": "chest" } }
+      { "equipment_slot": "chest" }
     ],
     "OR": [
       { "max_damage": { "min": 100.0 } },
-      { "unbreakable": { "equals": true } }
+      { "unbreakable": true }
     ],
-    "NOT": { "attack_speed": { "equals": 1.6 } }
+    "NOT": { "attack_speed": 1.6 }
   },
   "modifiers": {
     "attack_damage": 3.0,
