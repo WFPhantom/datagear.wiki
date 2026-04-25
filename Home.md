@@ -1,5 +1,6 @@
 UNDER CONSTRUCTION
 
+`data/<namespace>/datagear/modify/<file>.json`
 ```json
 {
   "target": ["minecraft:diamond_helmet", "#c:tools/melee_weapons"],
