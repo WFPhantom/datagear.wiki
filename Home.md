@@ -1,6 +1,6 @@
 UNDER CONSTRUCTION
 
-/datagear help - command in-game
+/dg help or /datagear help - help command in-game
 
 `data/<namespace>/datagear/modify/<file>.json`
 ```json
