@@ -10,7 +10,7 @@ UNDER CONSTRUCTION
   "operation": "add",                                                // add, set, multiply (Mandatory)
   "priority": 0,                                                     // In what order should this .json apply (Optional, default 0)
   "slot": "mainhand",                                                // What slot should the modifiers target (Optional)
-  "conditions": {                                                    // Conditions, Modifiers only apply if these are met
+  "conditions": {                                                    // Conditions, Modifiers only apply if these are met (Optional)
     "attack_damage": { "min": 5.0 },                                 // OR, NOT, statements on the same level are read as AND
     "armor": { "min": 2.0 },                                         // Supports min and max
     "equipment_slot": "chest",
@@ -20,7 +20,7 @@ UNDER CONSTRUCTION
     ],
     "NOT": { "attack_speed": 1.6 }
   },
-  "modifiers": {                                                     // Applied modifiers on the item
+  "modifiers": {                                                     // Applied modifiers on the item (Mandatory)
     "attack_damage": 3.0,
     "max_damage": 500,
     "mining_speed": 2.5,
